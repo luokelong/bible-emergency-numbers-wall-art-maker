@@ -1,0 +1,8 @@
+{
+  "name": "Bible Emergency Numbers Wall Art Maker",
+  "description": "Create and customize 100% vector printable Bible Emergency Numbers wall art with editable scripture rows, curated presets, framing options, and US Letter or A4 PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
